@@ -1,0 +1,286 @@
+body {
+  background-color: white;
+  /* width: 100px;
+  height: 80px; */
+}
+.series-1 img {
+  width: 60px;
+  height: 60px;
+  align-items: left;
+  /* background-color: none; */
+}
+.series-1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  align-items: center;
+  height: auto;
+  /* width: 30px; */
+  border: 00px solid blue;
+  gap: 20px;
+  padding-right: 350px;
+  margin-left: 55px;
+}
+
+#heading {
+  width: 100%;
+  color: green;
+  text-align: start;
+}
+.abc {
+  border: 1px solid black;
+  width: 10000px;
+}
+.icon-link2 {
+  text-decoration: none;
+  color: black;
+  width: 10px;
+  height: auto;
+  position: absolute;
+  top: 1px;
+  right: 10px;
+  z-index: 10;
+}
+.ham-burger-menu {
+  width: 30px;
+  height: 30px;
+  /* background-color: blue;
+  border-bottom: 3px solid black;
+  border-top: 10px solid black;
+  border-left: 3px solid black;
+  border-right: 3px solid black; */
+  text-align: center;
+  /* padding-right: 300px;
+  padding-left: 300px;
+  padding-top: 200px; */
+  position: relative;
+}
+
+.icon-link1 {
+  text-decoration: none;
+  color: black;
+  width: 10px;
+  height: auto;
+  position: absolute;
+  top: 8px;
+  right: -5px;
+}
+.input-bar {
+  width: 400px;
+  height: auto;
+}
+.magnifying-glass {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+}
+#text-link1 {
+  text-decoration: none;
+  color: black;
+  background-color: yellow;
+  width: 150px;
+  z-index: 10;
+}
+#text-link2 {
+  text-decoration: none;
+  color: black;
+  background-color: yellow;
+  width: 160px;
+  z-index: 10;
+}
+.text-links {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 100%;
+}
+.button-grid {
+  border: 2px solid black;
+  width: 200px;
+  height: 40px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  background-color: lightgray;
+  border-radius: 15px;
+  position: relative;
+  left: 20px;
+
+  gap: 5px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: row;
+  padding-right: -100px;
+  padding-left: 30px;
+}
+.img img {
+  width: 100px;
+  height: 70px;
+  position: absolute;
+  right: 1px;
+  bottom: -35px;
+}
+.button-grid p {
+  /* width: 70px;  */
+  height: auto;
+  text-align: center;
+  /* margin-bottom: 20px; */
+  /* margin-button: 1px; */
+  padding-right: 100px;
+  /* position: absolute; */
+}
+.img {
+  width: 40;
+  height: auto;
+  position: relative;
+
+  padding-right: 20px;
+}
+.img1 {
+  position: relative;
+}
+.img1 img {
+  position: absolute;
+  left: 1530px;
+  bottom: -280px;
+}
+.img2 img {
+  width: 472px;
+  height: 475px;
+  position: absolute;
+  top: 290px;
+  left: 1530px;
+}
+.img2 {
+  position: relative;
+}
+.img3 {
+  position: relative;
+}
+.img3 img {
+  width: 472px;
+  height: auto;
+  position: absolute;
+  top: 820px;
+  left: 1530px;
+}
+.img4 img {
+  width: 472px;
+  height: 375px;
+  position: absolute;
+  top: 579px;
+  left: 1040px;
+}
+.img4 {
+  position: relative;
+}
+.one {
+  font-size: 50px;
+  /* width: 25px;
+  height: auto; */
+}
+.two {
+  font-size: 25px;
+  /* width: 50px;
+  height: 2px; */
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  border: 010px, black;
+  width: 80px;
+  height: auto;
+  background-color: lawngreen;
+  padding-right: 200px;
+  padding-bottom: 25px;
+  padding-left: 25px;
+  padding-top: 25px;
+  border-radius: 8%;
+  position: absolute;
+  top: 400px;
+  left: 1200px;
+}
+.Text {
+  position: relative;
+}
+.Long-text {
+  position: relative;
+}
+.long-text {
+  position: absolute;
+  top: 400px;
+  font-size: 20px;
+}
+.avg-test {
+  font-size: 40px;
+  position: absolute;
+  top: 500px;
+}
+.Avg-test {
+  position: relative;
+}
+.small-test {
+  font-size: 18px;
+  position: absolute;
+  top: 600px;
+}
+.Small-test {
+  position: relative;
+}
+.Last-link {
+  position: relative;
+}
+.last-link {
+  display: flex;
+  flex-direction: row;
+  background-color: gray;
+  width: 220px;
+  height: 70px;
+  align-items: center;
+  gap: 50px;
+  border-radius: 6%;
+  padding-left: 15px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  /* margin-right: 100px; */
+  position: absolute;
+  top: 800px;
+}
+.last-link img {
+  width: 50px;
+  height: 40px;
+}
+.last-link1 {
+  font-size: 25px;
+  color: black;
+  text-decoration: none;
+}
+.second-last-link {
+  display: flex;
+  flex-direction: row;
+  border: 1px, black;
+  border-radius: 6%;
+  width: 220px;
+  height: 70px;
+  background-color: green;
+  color: white;
+  align-items: center;
+  padding-left: 35px;
+  position: absolute;
+  left: 250px;
+  top: 820px;
+}
+.second-last-link1 {
+  font-size: 25px;
+  color: white;
+  text-decoration: none;
+}
+.second-last-link img {
+  width: 90px;
+  height: 70px;
+  background-color: green;
+}
+.Second-last-link {
+  position: relative;
+}
